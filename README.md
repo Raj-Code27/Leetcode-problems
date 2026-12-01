@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0020-valid-parentheses/) | Easy |
 | [0043-multiply-strings](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0043-multiply-strings/) | Medium |
 | [0049-group-anagrams](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0049-group-anagrams/) | Medium |
 | [0168-excel-sheet-column-title](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0168-excel-sheet-column-title/) | Easy |
@@ -208,4 +209,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0523-continuous-subarray-sum/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0020-valid-parentheses/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
