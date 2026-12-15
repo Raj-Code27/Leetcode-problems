@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0171-excel-sheet-column-number](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0409-longest-palindrome](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0409-longest-palindrome/) | Easy |
 | [0459-repeated-substring-pattern](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0459-repeated-substring-pattern/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -159,6 +160,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0523-continuous-subarray-sum](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0525-contiguous-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
