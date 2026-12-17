@@ -39,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0128-longest-consecutive-sequence](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0162-find-peak-element/) | Medium |
+| [0189-rotate-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0215-kth-largest-element-in-an-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0228-summary-ranges](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0228-summary-ranges/) | Easy |
@@ -91,6 +92,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0070-climbing-stairs/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0171-excel-sheet-column-number/) | Easy |
+| [0189-rotate-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0189-rotate-array/) | Medium |
 | [0263-ugly-number](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0263-ugly-number/) | Easy |
 | [0292-nim-game](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0292-nim-game/) | Easy |
 | [0326-power-of-three](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0326-power-of-three/) | Easy |
@@ -282,4 +284,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0189-rotate-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0189-rotate-array/) | Medium |
 <!---LeetCode Topics End-->
