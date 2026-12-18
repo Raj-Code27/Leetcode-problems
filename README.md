@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1991-find-the-middle-index-in-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2016-maximum-difference-between-increasing-elements/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2270-number-of-ways-to-split-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -160,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1991-find-the-middle-index-in-array/) | Easy |
+| [2270-number-of-ways-to-split-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/Raj-Code27/Leetcode-problems/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
