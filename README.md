@@ -82,6 +82,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0209-minimum-size-subarray-sum](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0374-guess-number-higher-or-lower](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0528-random-pick-with-weight/) | Medium |
+| [0633-sum-of-square-numbers](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0713-subarray-product-less-than-k](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0713-subarray-product-less-than-k/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
@@ -105,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0342-power-of-four](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0342-power-of-four/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0528-random-pick-with-weight/) | Medium |
+| [0633-sum-of-square-numbers](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
@@ -298,6 +300,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0189-rotate-array/) | Medium |
+| [0633-sum-of-square-numbers](https://github.com/Raj-Code27/Leetcode-problems/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1089-duplicate-zeros](https://github.com/Raj-Code27/Leetcode-problems/tree/main/1089-duplicate-zeros/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
